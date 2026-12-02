@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Todimu Isewon — Writing</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F3F1EC}
+a{color:#111113}a:hover{color:#2B3CFF}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #111113; background: #F3F1EC; min-height: 100vh">
+
+<header style="padding: 20px clamp(20px, 5vw, 64px); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; max-width: 1312px; margin: 0 auto">
+<a href="Main.dc.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 20px; letter-spacing: -0.02em">
+<span style="width: 14px; height: 14px; background: {{accent}}; display: inline-block; border-radius: 3px"></span>todimu.net</a>
+<nav aria-label="Primary" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px">
+<a href="Main.dc.html" style="padding: 12px 16px; text-decoration: none; font-weight: 500; font-size: 15px">Home</a>
+<a href="Work.dc.html" style="padding: 12px 16px; text-decoration: none; font-weight: 500; font-size: 15px">Work</a>
+<a href="Writing.dc.html" style="padding: 12px 16px; text-decoration: none; font-weight: 600; font-size: 15px">Writing</a>
+<a href="Main.dc.html#contact" style="padding: 12px 20px; text-decoration: none; font-weight: 600; font-size: 15px; background: #111113; color: #F3F1EC; border-radius: 999px">Get in touch</a>
+</nav>
+</header>
+
+<section style="max-width: 1312px; margin: 0 auto; padding: clamp(48px, 7vw, 96px) clamp(20px, 5vw, 64px) 64px; display: flex; flex-direction: column; gap: 24px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 14px; letter-spacing: 0.04em; text-transform: uppercase; color: #55545A">Writing</p>
+<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(48px, 7vw, 104px); line-height: 0.95; letter-spacing: -0.045em; max-width: 1100px">I write down <span style="background: #D4FF3F; padding: 0 0.12em; border-radius: 0.08em">why</span>, not just how.</h1>
+<p style="margin: 0; max-width: 640px; font-size: 19px; line-height: 1.55; color: #3A3940">Engineering-journey write-ups on identity, infrastructure and the odd experiment — mostly published on Medium.</p>
+</section>
+
+<section aria-label="Series" style="max-width: 1312px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 64px)">
+<div style="background: #111113; color: #F3F1EC; border-radius: 28px; padding: clamp(28px, 4vw, 48px); display: flex; flex-direction: column; gap: 28px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; align-items: baseline">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(30px, 3.4vw, 48px); letter-spacing: -0.035em; line-height: 1">Series: Deploying Keycloak in Production</h2>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #D4FF3F">CODEX · 3 PARTS</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px">
+<a href="https://medium.com/codex/deploying-keycloak-in-production-style-single-node-setup-with-docker-nginx-and-tls-c4375b3d255c" style="background: {{accent}}; color: #FFFFFF; text-decoration: none; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 12px; min-height: 180px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px">PART 1 · PUBLISHED</span>
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 22px; line-height: 1.2">A production-style single-node setup with Docker, NGINX and TLS</span>
+<span style="margin-top: auto; font-weight: 600">Read ↗</span>
+</a>
+<div style="border: 1px solid #3A3940; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 12px; min-height: 180px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #A9A8AE">PART 2 · COMING SOON</span>
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 22px; line-height: 1.2">A highly available Keycloak cluster on AWS ECS</span>
+</div>
+<div style="border: 1px solid #3A3940; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 12px; min-height: 180px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #A9A8AE">PART 3 · PLANNED</span>
+<span style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: 22px; line-height: 1.2">Running the cluster on Kubernetes</span>
+</div>
+</div>
+</div>
+</section>
+
+<section aria-label="All articles" style="max-width: 1312px; margin: 0 auto; padding: 96px clamp(20px, 5vw, 64px) 112px; display: flex; flex-direction: column; gap: 32px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(30px, 3.4vw, 48px); letter-spacing: -0.035em">All articles</h2>
+<div style="display: flex; flex-direction: column">
+<a href="https://medium.com/codex/deploying-keycloak-in-production-style-single-node-setup-with-docker-nginx-and-tls-c4375b3d255c" style="display: flex; flex-wrap: wrap; gap: 12px 32px; padding: 32px 0; border-top: 1.5px solid #111113; text-decoration: none">
+<span style="flex: 0 0 140px; font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #55545A">2026 · CodeX</span>
+<span style="flex: 999 1 480px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(22px, 2.4vw, 32px); letter-spacing: -0.02em; line-height: 1.15">Deploying Keycloak on AWS: A Production-Style Single-Node Setup</span><span style="font-size: 17px; line-height: 1.55; color: #3A3940">Keycloak on AWS with Docker, NGINX as a reverse proxy, and TLS — and the reasoning behind each choice.</span></span>
+<span style="flex: 0 0 auto; font-weight: 600">Read ↗</span>
+</a>
+<a href="https://medium.com/codex/conversational-sql-enabling-user-friendly-database-interactions-with-gemini-pro-2e26c9828723" style="display: flex; flex-wrap: wrap; gap: 12px 32px; padding: 32px 0; border-top: 1px solid #CFCBC2; text-decoration: none">
+<span style="flex: 0 0 140px; font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #55545A">2024 · CodeX</span>
+<span style="flex: 999 1 480px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(22px, 2.4vw, 32px); letter-spacing: -0.02em; line-height: 1.15">Conversational SQL with Gemini Pro</span><span style="font-size: 17px; line-height: 1.55; color: #3A3940">Letting non-technical users query MySQL by turning natural language into SQL.</span></span>
+<span style="flex: 0 0 auto; font-weight: 600">Read ↗</span>
+</a>
+<a href="https://medium.com/stakefair/building-an-account-number-classifier-with-spring-boot-1ab56f4df333" style="display: flex; flex-wrap: wrap; gap: 12px 32px; padding: 32px 0; border-top: 1px solid #CFCBC2; border-bottom: 1px solid #CFCBC2; text-decoration: none">
+<span style="flex: 0 0 140px; font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #55545A">2024 · Stakefair</span>
+<span style="flex: 999 1 480px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(22px, 2.4vw, 32px); letter-spacing: -0.02em; line-height: 1.15">Building an Account Number Classifier with Spring Boot</span><span style="font-size: 17px; line-height: 1.55; color: #3A3940">Classifying Nigerian NUBAN account numbers by bank, with uses in transaction routing and USSD.</span></span>
+<span style="flex: 0 0 auto; font-weight: 600">Read ↗</span>
+</a>
+</div>
+</section>
+
+<footer style="background: #111113; color: #F3F1EC">
+<div style="max-width: 1312px; margin: 0 auto; padding: 40px clamp(20px, 5vw, 64px); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px">
+<a href="https://medium.com/@todimu_isewon" style="color: #F3F1EC; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 24px; padding: 8px 0">Follow on Medium ↗</a>
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #A9A8AE">© 2026 Todimu Isewon · todimu.net</p>
+</div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#2B3CFF","options":["#2B3CFF","#C2410C","#047857","#7A3CFF"]},"$preview":{"width":1440,"height":1700}}'>
+class Component extends DCLogic {
+renderVals() {
+return { accent: this.props.accent ?? '#2B3CFF' };
+}
+}
+</script>
+</body>
+</html>
