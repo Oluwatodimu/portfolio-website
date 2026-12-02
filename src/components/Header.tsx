@@ -1,59 +1,36 @@
-import { useState } from 'react';
 import { Link, NavLink } from 'react-router-dom';
 import styles from './Header.module.css';
-import NavMenu from './NavMenu';
 
 const links = [
-  { to: '/', label: 'Home', end: true },
-  { to: '/about', label: 'About' },
-  { to: '/work', label: 'Work' },
-  { to: '/projects', label: 'Projects' },
-  { to: '/blogs', label: 'Blogs' },
+    { to: '/', label: 'Home', end: true },
+    { to: '/work', label: 'Work' },
+    { to: '/writing', label: 'Writing' },
 ];
 
 function Header() {
-  const [menuOpen, setMenuOpen] = useState(false);
-  const toggleMenu = () => setMenuOpen((prev) => !prev);
-
-  return (
-    <header className={styles.header}>
-      <div className={styles.inner}>
-        <Link to="/" className={styles.logo} aria-label="Home">
-          <span className={styles.dot} />
-          todimu.net
-        </Link>
-
-        <nav className={styles.desktopNav} aria-label="Primary">
-          {links.map((l) => (
-            <NavLink
-              key={l.to}
-              to={l.to}
-              end={l.end}
-              className={({ isActive }) =>
-                `${styles.navLink} ${isActive ? styles.active : ''}`
-              }
-            >
-              {l.label}
-            </NavLink>
-          ))}
-          <NavLink to="/contact" className={styles.navCta}>
-            Contact
-          </NavLink>
-        </nav>
-
-        <button
-          className={styles.hamburger}
-          onClick={toggleMenu}
-          aria-label="Open menu"
-          aria-expanded={menuOpen}
-        >
-          ☰
-        </button>
-      </div>
-
-      <NavMenu isOpen={menuOpen} toggleMenu={toggleMenu} />
-    </header>
-  );
+    return (
+        <header className={styles.header}>
+            <Link to="/" className={styles.logo}>
+                <span className={styles.mark} aria-hidden="true" />
+                todimu.net
+            </Link>
+            <nav aria-label="Primary" className={styles.nav}>
+                {links.map((l) => (
+                    <NavLink
+                        key={l.to}
+                        to={l.to}
+                        end={l.end}
+                        className={({ isActive }) => `${styles.link} ${isActive ? styles.active : ''}`}
+                    >
+                        {l.label}
+                    </NavLink>
+                ))}
+                <Link to="/#contact" className={styles.cta}>
+                    Get in touch
+                </Link>
+            </nav>
+        </header>
+    );
 }
 
 export default Header;
