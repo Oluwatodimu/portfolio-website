@@ -42,7 +42,7 @@ export const profile = {
 };
 
 export const highlights = [
-    { value: '5+', label: 'years building backends in payments and fintech' },
+    { value: '5+', label: 'years building backend and platform systems' },
     { value: 'Infra', label: 'Kafka, Terraform, AWS and GCP, run in production' },
     { value: 'IAM', label: 'Keycloak running in production at auth.todimu.net' },
     { value: 'OSS', label: 'Treblle Java SDK, published on Maven Central' },
@@ -61,7 +61,7 @@ export const roles: Role[] = [
             { title: 'Backend Engineer II', period: 'May 2024 - Apr 2026' },
         ],
         summary:
-            'Central identity platform, shared Spring Boot libraries used across teams, and the Kafka platform with Terraform-managed topics and access. Earlier, compliance systems for transaction monitoring and crypto wallet screening.',
+            'Central identity platform, shared Spring Boot libraries used across teams, and the Kafka platform with Terraform-managed topics and access. Earlier, compliance systems for transaction monitoring, KYC and sanctions screening, feeding real-time decisions downstream.',
         featured: true,
     },
     {
@@ -80,6 +80,7 @@ export const roles: Role[] = [
         period: '2022 - 2024',
         timelineTitle: 'Backend Engineer',
         meta: 'Jun 2022 - May 2024 · Lagos',
+        link: { href: 'https://corporate.payu.com/', label: 'corporate.payu.com' },
         titles: [{ title: 'Backend Engineer' }],
         summary:
             'Third-party API integrations in Java and Spring Boot, the data model and pricing features of a company-wide rate service, and automated daily reconciliation. Also built CI/CD pipelines and shared on-call and SRE duties.',
@@ -179,7 +180,7 @@ export const projects: Project[] = [
         title: 'SaveSpendr',
         tag: 'Microservices',
         description:
-            'Financial platform with users, merchants, wallets and multi-currency support, secured with Keycloak OIDC and role-based access through an API gateway.',
+            'A microservices platform with user, merchant and wallet services, secured with Keycloak OIDC and role-based access through an API gateway.',
         tools: ['Spring Boot', 'Spring Cloud Gateway', 'MySQL'],
         link: { href: 'https://github.com/Oluwatodimu/savespendr-v2', label: 'View repository' },
         variant: 'light',
@@ -197,7 +198,7 @@ export const projects: Project[] = [
     },
     {
         title: 'NUBAN classifier',
-        tag: 'Payments',
+        tag: 'Classification',
         description:
             'A Spring Boot service that maps Nigerian NUBAN account numbers to their banks for better transaction routing, with a USSD use case.',
         tools: ['Java', 'Spring Boot', 'USSD'],

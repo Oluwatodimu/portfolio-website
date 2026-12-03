@@ -18,9 +18,9 @@ function Home() {
                         that stays up.
                     </h1>
                     <p className={styles.heroLead}>
-                        I design and build event-driven backend systems and the platforms other engineers build on, from
-                        compliance pipelines and real-time decisioning to OAuth2 identity and shared libraries. Java
-                        first, with Go and Python close behind.
+                        I build backend systems and take them all the way to production: identity and access, event-driven
+                        services, shared libraries, and the AWS and GCP infrastructure, CI/CD and observability behind
+                        them. Java first, with Go and Python close behind.
                     </p>
                     <div className={styles.actions}>
                         <Link to="/work" className={ui.btnPrimary}>
@@ -116,7 +116,7 @@ function Home() {
                 <div className={styles.splitHead}>
                     <p className={ui.eyebrow}>02 / Experience</p>
                     <h2 className={ui.sectionTitle}>Where I've worked</h2>
-                    <p className={styles.splitNote}>Mostly Java, some Go, always close to money moving.</p>
+                    <p className={styles.splitNote}>Mostly Java, some Go, usually on the systems other teams depend on.</p>
                 </div>
                 <ol className={`${ui.rowList} ${styles.splitBody}`}>
                     {roles.map((r) => (
@@ -188,7 +188,7 @@ function Home() {
                         </div>
                         <div className={styles.about}>
                             <p>
-                                I'm a backend engineer based in Nigeria with five-plus years in payments. At Flutterwave I
+                                I'm an engineer based in Nigeria with five-plus years building backend and platform systems. At Flutterwave I
                                 moved from compliance engineering (transaction monitoring, KYC and sanctions screening) to
                                 platform work: a central identity platform, shared Spring Boot libraries used across teams,
                                 and the Kafka platform other teams build on.
