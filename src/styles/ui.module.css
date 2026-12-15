@@ -60,9 +60,10 @@
 }
 
 .highlight {
-  background: var(--lime);
-  padding: 0 0.12em;
-  border-radius: 0.08em;
+  background: linear-gradient(to bottom, transparent 15%, var(--lime) 15%, var(--lime) 90%, transparent 90%);
+  padding: 0 0.1em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
 }
 
 .textLink {

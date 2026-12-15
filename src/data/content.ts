@@ -34,7 +34,7 @@ export const profile = {
     name: 'Todimu Isewon',
     role: 'Backend & Platform Engineer',
     email: 'todiwon23@gmail.com',
-    location: 'Lagos, Nigeria · Open to remote or relocation (EMEA, EU, US)',
+    location: 'Open to remote roles or relocation (EMEA, EU, US)',
     current: 'Senior Software Engineer at Flutterwave',
     github: 'https://github.com/Oluwatodimu',
     linkedin: 'https://www.linkedin.com/in/todimu-isewon/',
@@ -54,7 +54,7 @@ export const roles: Role[] = [
         period: '2024 - now',
         timelineTitle: 'Senior Software Engineer · previously Backend Engineer II',
         timelineSummary: 'Identity platform, shared libraries, Kafka platform with Terraform',
-        meta: 'May 2024 - Present · Lagos',
+        meta: 'May 2024 - Present · San Francisco HQ',
         link: { href: 'https://flutterwave.com', label: 'flutterwave.com' },
         titles: [
             { title: 'Senior Software Engineer', period: 'May 2026 - now' },
@@ -79,7 +79,7 @@ export const roles: Role[] = [
         company: 'PayU',
         period: '2022 - 2024',
         timelineTitle: 'Backend Engineer',
-        meta: 'Jun 2022 - May 2024 · Lagos',
+        meta: 'Jun 2022 - May 2024 · Amsterdam HQ',
         link: { href: 'https://corporate.payu.com/', label: 'corporate.payu.com' },
         titles: [{ title: 'Backend Engineer' }],
         summary:

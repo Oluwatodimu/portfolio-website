@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { FiArrowRight, FiArrowUpRight, FiMapPin } from 'react-icons/fi';
+import { FiArrowRight, FiArrowUpRight, FiGlobe } from 'react-icons/fi';
 import ui from '../styles/ui.module.css';
 import styles from './Home.module.css';
 import portrait from './about-me.jpg';
@@ -31,7 +31,7 @@ function Home() {
                         </a>
                     </div>
                     <p className={styles.location}>
-                        <FiMapPin aria-hidden="true" />
+                        <FiGlobe aria-hidden="true" />
                         {profile.location}
                     </p>
                 </div>
@@ -116,7 +116,7 @@ function Home() {
                 <div className={styles.splitHead}>
                     <p className={ui.eyebrow}>02 / Experience</p>
                     <h2 className={ui.sectionTitle}>Where I've worked</h2>
-                    <p className={styles.splitNote}>Mostly Java, some Go, usually on the systems other teams depend on.</p>
+                    <p className={styles.splitNote}>Primarily Java, with extensive experience in Go and Python, usually on the systems other teams depend on.</p>
                 </div>
                 <ol className={`${ui.rowList} ${styles.splitBody}`}>
                     {roles.map((r) => (
@@ -135,7 +135,7 @@ function Home() {
             <section className={ui.section}>
                 <div className={ui.headText}>
                     <p className={ui.eyebrow}>03 / Stack</p>
-                    <h2 className={ui.sectionTitle}>What I reach for</h2>
+                    <h2 className={ui.sectionTitle}>Skills &amp; Tools</h2>
                 </div>
                 <div className={styles.stackGrid}>
                     {stack.map((s) => (
@@ -157,7 +157,7 @@ function Home() {
                 <div className={ui.sectionHead}>
                     <div className={ui.headText}>
                         <p className={ui.eyebrow}>04 / Writing</p>
-                        <h2 className={ui.sectionTitle}>Notes from the build</h2>
+                        <h2 className={ui.sectionTitle}>Articles &amp; Write-ups</h2>
                     </div>
                     <Link to="/writing" className={ui.textLink}>
                         All articles <FiArrowRight aria-hidden="true" />
@@ -188,7 +188,7 @@ function Home() {
                         </div>
                         <div className={styles.about}>
                             <p>
-                                I'm an engineer based in Nigeria with five-plus years building backend and platform systems. At Flutterwave I
+                                I'm an Engineer with five-plus years building backend and platform systems. At Flutterwave I
                                 moved from compliance engineering (transaction monitoring, KYC and sanctions screening) to
                                 platform work: a central identity platform, shared Spring Boot libraries used across teams,
                                 and the Kafka platform other teams build on.
